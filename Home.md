@@ -1,1 +1,1 @@
-![sweet cron](https://family.redbarn.org/~vixie/sweetcron.png)
+![sweet cron](http://family.redbarn.org/~vixie/sweetcron.png)
