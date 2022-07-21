@@ -1,1 +1,1 @@
-&copyright; 2022 All Rights Reserved
+&copy; 2022 All Rights Reserved
